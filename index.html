@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Movie App Download - Download Latest Movies & Series MovieApp.in</title>
+      <script>
+    (function() {
+      var currentUrl = window.location.href;
+      if (currentUrl.indexOf('?m=1') > -1 || currentUrl.indexOf('?m=0') > -1) {
+        var cleanUrl = currentUrl.replace('?m=1', '').replace('?m=0', '');
+        window.history.replaceState({}, document.title, cleanUrl);
+      }
+    })();
+    </script>
+
+  <!-- Primary Meta Tags -->
+
+<meta name="title" content="Movie App Download - Download Latest Movies & Series App">
+<meta name="description" content="Download the best Movie App for Android and iOS. Stream and download the latest HD movies, web series, and TV shows easily for free at MovieApp.in Download.">
+<meta name="keywords" content="Movie App Download, download movie app, latest movie app apk, free movie download app, movie streaming MovieApp.in">
+<meta name="robots" content="index, follow">
+<meta name="language" content="Bengali, English">
+<meta name="author" content="Movie App Download">
+
+<!-- Open Graph / Facebook / WhatsApp -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.movieapp.in/">
+<meta property="og:title" content="Movie App Download - Download Latest Movies & Series App">
+<meta property="og:description" content="Download the best Movie App for Android and iOS. Stream and download the latest HD movies, web series, and TV shows easily for free.">
+<meta property="og:image" content="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj69BtR7K5vSitzL5_7RxJlTXnZ4tNQqmPMRWUT9fUYcwJRlS6zfPAD864Tu1NBF4xGB6iiEXBxDGFVBC3PFrpx5ELoeMA4yJ67X1Df1A4pkNDrKSn00IByQBNULEVziJOCp7POX69Pnz9cYSR3cC_GDxIk_DSwgXm30dHuE2JQMQ2vmBS-58-Kj6l0jpY/s1600/movieapp.png">
+
+<!-- Twitter -->
+<meta property="twitter:card" content="summary_large_image">
+<meta property="twitter:url" content="https://www.movieapp.in/">
+<meta property="twitter:title" content="Movie App Download - Download Latest Movies & Series App">
+<meta property="twitter:description" content="Download the best Movie App for Android and iOS. Stream and download the latest HD movies, web series, and TV shows easily for free.">
+<meta property="twitter:image" content="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj69BtR7K5vSitzL5_7RxJlTXnZ4tNQqmPMRWUT9fUYcwJRlS6zfPAD864Tu1NBF4xGB6iiEXBxDGFVBC3PFrpx5ELoeMA4yJ67X1Df1A4pkNDrKSn00IByQBNULEVziJOCp7POX69Pnz9cYSR3cC_GDxIk_DSwgXm30dHuE2JQMQ2vmBS-58-Kj6l0jpY/s1600/movieapp.png">
+
+<!-- Canonical URL -->
+<link rel="canonical" href="https://www.movieapp.in/">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap');
+.disable-cover {
+    object-fit: unset !important; /* অথবা object-fit: contain !important; */
+  }
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #000000;
+      color: #ffffff;
+      overflow-x: hidden;
+    }
+
+    /* Glow Effect for Hero & Buttons */
+    .glow-effect {
+      box-shadow: 0 0 25px rgba(229, 9, 20, 0.5);
+    }
+    
+    .glow-effect:hover {
+      box-shadow: 0 0 35px rgba(229, 9, 20, 0.8);
+    }
+
+    /* Arrow Pulsing Animation */
+    @keyframes pulse-arrow-right {
+      0%, 100% { transform: translateX(0); }
+      50% { transform: translateX(8px); }
+    }
+
+    @keyframes pulse-arrow-left {
+      0%, 100% { transform: translateX(0); }
+      50% { transform: translateX(-8px); }
+    }
+
+    .animate-arrow-r {
+      animation: pulse-arrow-right 1.2s infinite;
+    }
+
+    .animate-arrow-l {
+      animation: pulse-arrow-left 1.2s infinite;
+    }
+
+    /* Custom Scrollbar for Screenshots horizontal scroll */
+    .screenshot-scroll::-webkit-scrollbar {
+      height: 6px;
+    }
+
+    .screenshot-scroll::-webkit-scrollbar-track {
+      background: #111827;
+      border-radius: 10px;
+    }
+
+    .screenshot-scroll::-webkit-scrollbar-thumb {
+      background: #e50914;
+      border-radius: 10px;
+    }
+
+    .screenshot-scroll {
+      scrollbar-width: thin;
+      scrollbar-color: #e50914 #111827;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col justify-between selection:bg-red-600 selection:text-white">
+
+  <!-- 1. Header / Top Navigation -->
+  <header class="w-full py-5 px-6 md:px-12 flex justify-between items-center border-b border-zinc-900 bg-zinc-950/80 backdrop-blur-md sticky top-0 z-50">
+    <a href="/"><div class="flex items-center gap-3">
+      <div class="w-9 h-9 rounded-full bg-red-600 flex items-center justify-center font-black text-xl text-white shadow-lg shadow-red-600/30">
+        M
+      </div>
+      <h1 class="text-2xl md:text-3xl font-black tracking-wider text-white uppercase">
+        MovieApp<span class="text-red-600">.in</span>
+        </h1>
+    </div></a>
+    
+    <a href="https://cdn.jsdelivr.net/gh/appcreator05/MovieApp.in@main/f/MovieApp.apk" class="hidden sm:inline-flex items-center gap-2 bg-red-600 hover:bg-red-700 text-white font-bold px-5 py-2.5 rounded-full transition-all duration-300 text-sm">
+      <i class="fa-solid fa-download"></i> Get App
+    </a>
+  </header>
+
+  <!-- Main Container -->
+  <main class="max-w-7xl mx-auto w-full px-4 sm:px-6 md:px-8 py-8 md:py-12 flex-grow flex flex-col justify-center">
+
+    <!-- 2. Hero Section (Logo + Heading + Download Button) -->
+    <section class="flex flex-col md:flex-row items-center justify-center gap-8 md:gap-14 my-6 md:my-10">
+      
+    <div class="flex-shrink-0">
+  <div class="w-36 h-36 sm:w-44 sm:h-44 md:w-52 md:h-52 rounded-full border-4 border-red-600/80 bg-zinc-900 flex items-center justify-center shadow-2xl relative group transition-transform duration-500 hover:scale-105 overflow-hidden p-1">
+    <div class="absolute inset-0 rounded-full bg-red-600/10 blur-xl group-hover:bg-red-600/20 transition-all"></div>
+    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjbUNPdetNYBivx1htoctzsWV4H1kWwwwwn60ZGUlDLX0VAZ5wzDnMvcT3k_kjP8Rc6pf8w7usblErSSKWb3fw-ur7YrLbjr69pk8rZyTvzhdMqnt1zoe_zle15Kq-iks3y9-ExtjLtmJk3g5u0gAhcoHy9pfwy6Y1ac_Odj9xFc4I6ItkRLiqsP9HFwPs/s1600/logo.png" alt="App Logo" class="w-full h-full object-cover rounded-full relative z-10">
+  </div>
+</div>
+
+      <!-- Text & Download Area -->
+      <div class="flex flex-col items-center text-center md:items-start md:text-left max-w-xl">
+        <h2 class="text-3xl sm:text-4xl md:text-5xl font-extrabold text-white leading-tight mb-6">
+          Best Entertainment <br class="hidden sm:block"/>
+          <span class="text-transparent bg-clip-text bg-gradient-to-r from-red-500 via-red-600 to-orange-500">
+            MovieApp.in
+          </span>
+        </h2>
+
+        <!-- Download Action Area with Animated Arrows -->
+        <div id="download" class="flex items-center justify-center gap-3 sm:gap-6 mt-2 w-full md:w-auto">
+          
+          <!-- Left Arrow -->
+          <div class="text-red-500 text-2xl sm:text-3xl md:text-4xl animate-arrow-r">
+            <i class="fa-solid fa-right-long"></i>
+          </div>
+
+          <!-- Download Button -->
+          <!-- Download Button -->
+<a href="https://cdn.jsdelivr.net/gh/appcreator05/MovieApp.in@main/f/MovieApp.apk" download="VDOSKy.apk" onclick="triggerDownload(event)" class="glow-effect bg-red-600 hover:bg-red-700 text-white text-lg sm:text-2xl font-black px-8 sm:px-12 py-3.5 sm:py-4 rounded-2xl border-2 border-red-500 flex items-center gap-3 transition-all transform hover:-translate-y-1 active:translate-y-0">
+  <i class="fa-solid fa-download text-xl sm:text-2xl"></i>
+  <span>Download</span>
+</a>
+
+          <!-- Right Arrow -->
+          <div class="text-red-500 text-2xl sm:text-3xl md:text-4xl animate-arrow-l">
+            <i class="fa-solid fa-left-long"></i>
+          </div>
+
+        </div>
+
+        <p class="text-zinc-400 text-xs sm:text-sm mt-4 text-center md:text-left">
+          <i class="fa-solid fa-shield-halved text-green-500 mr-1"></i> Safe & Secure APK • Version 301 (13MB)
+        </p>
+      </div>
+
+    </section>
+
+    <!-- 3. Screenshots Carousel / Horizontally Scrollable Row -->
+    <section class="mt-12 md:mt-16 w-full">
+      <div class="flex items-center justify-between mb-4 px-2">
+        <h3 class="text-lg sm:text-xl font-bold text-zinc-200 flex items-center gap-2">
+          <i class="fa-solid fa-mobile-screen-button text-red-600"></i> App Screenshots
+        </h3>
+        <span class="text-xs text-zinc-500 flex items-center gap-1">
+          Scroll Right <i class="fa-solid fa-arrow-right"></i>
+        </span>
+      </div>
+
+      <!-- Scrollable Container -->
+      <div class="screenshot-scroll flex gap-4 sm:gap-6 overflow-x-auto pb-6 pt-2 snap-x snap-mandatory">
+        
+        <!-- Screenshot Item 1 -->
+<div class="flex-none w-40 sm:w-48 md:w-56 aspect-[9/16] bg-zinc-900 border-2 border-zinc-800 rounded-2xl overflow-hidden snap-start relative group shadow-lg hover:border-red-600 transition-all duration-300">
+          <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiFN5pvpfeo54TOxkyyXZrqQMh50HOyplBSTN7db7HcxE9QQgzoH-lVUnyD5iqydtPYhmb5IFxILEexuFFLS3FFM2Oso5s_Sd-P6AfF9Nr1BY253x68tXGT9b_yvh7das67TonknPJNOXktXOn-EOGp4u2jQGsnRYFUg8aAglGK-_Zy1G62EpTxy0-b9n0/s1600/Screenshot2.jpg" alt="Screenshot 1" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-transparent to-transparent flex items-end p-3">
+            <span class="text-xs font-bold text-zinc-200">Home Screen</span>
+          </div>
+        </div>
+
+        <!-- Screenshot Item 2 -->
+<div class="flex-none w-40 sm:w-48 md:w-56 aspect-[9/16] bg-zinc-900 border-2 border-zinc-800 rounded-2xl overflow-hidden snap-start relative group shadow-lg hover:border-red-600 transition-all duration-300">
+          <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjzJ-8OdmsErtOKtWPsMAMS_4HcFzpJTJLgYmqUcZfQrJqUmFk7coh9q8lVR86NdTf7iSk4A_CODpD8WOTLLChgtqoIKNDVOuWEQQG88Cfbd6dig2_Lz8IJx1Ye89ni9s_Nlz0RDdh45WhijL1fQMTyYXbI_EVOl6QVPARp7e84eyFirSQ4IJWkFUBvHOI/s1600/Screenshot1.jpg" alt="Screenshot 1" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-transparent to-transparent flex items-end p-3">
+            <span class="text-xs font-bold text-zinc-200">Home Screen</span>
+          </div>
+        </div>
+
+        <!-- Screenshot Item 3 -->
+        <div class="flex-none w-40 sm:w-48 md:w-56 aspect-[9/16] bg-zinc-900 border-2 border-zinc-800 rounded-2xl overflow-hidden snap-start relative group shadow-lg hover:border-red-600 transition-all duration-300">
+          <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6tiTnrEXOUhCGVW-tlgv8KpY5fdTni-Oua_-sNYEdVvY8xW9V6ijP3hvzbv0ayqw6EPPEC7Z3DYiuEH-sZyA69U67iCuoq9iDNIObEQRd9icWfWqK_TFIBCv6l_WUhq4Tc9rkWU-MmVHqvQrW9n2FvQaPTrwEwvDTCGcB0AgnmQ1FrN1V2YyjEH0UNr0/s1600/Screenshot3.jpg" alt="Screenshot 1" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-transparent to-transparent flex items-end p-3">
+            <span class="text-xs font-bold text-zinc-200">Plyer Screen</span>
+          </div>
+        </div>
+
+        <!-- Screenshot Item 4 -->
+       <div class="flex-none w-40 sm:w-48 md:w-56 aspect-[9/16] bg-zinc-900 border-2 border-zinc-800 rounded-2xl overflow-hidden snap-start relative group shadow-lg hover:border-red-600 transition-all duration-300">
+          <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6Hag0p3RuUZjEiZvPvKomVhI_sFakdby5dG2RRPpKIZrQ2Re_CEObLW2Zvk4ZLS_XvbVW4wwn7ard7z98Hh_C_aBTIBB6oO7tT77ZxoX0wcIiqd3bNSDOsQhKb_U9Kb9KIGAuXTzE0c-z5mtI1QKNhlVuIUV8D1vbCtknZI-o4eN9DJnDX9rwjqzYgrw/s1600/Screenshot4.jpg" alt="Screenshot 1" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-transparent to-transparent flex items-end p-3">
+            <span class="text-xs font-bold text-zinc-200">Catagory Screen</span>
+          </div>
+        </div>
+
+        <!-- Screenshot Item 5 -->
+        <div class="flex-none w-40 sm:w-48 md:w-56 aspect-[9/16] bg-zinc-900 border-2 border-zinc-800 rounded-2xl overflow-hidden snap-start relative group shadow-lg hover:border-red-600 transition-all duration-300">
+          <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEkOuL4p2EJKdwWfz0r-EHnViedi3aqltxQzgDIjszUw8Li_N_-f1TPxbpRVD10icS_5fDE20HV-mwiDXpOu_dtWckodji54djqQk5IVWpkCUh52q0ZLzjs7AACZnUjFlacAGPoajLe54Mu5VqkzDHXBLsN4PAVfsC9KotR7lX12YHWrpIIAQN83Fbd6A/s1600/Screenshot5.jpg" alt="Screenshot 1" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-transparent to-transparent flex items-end p-3">
+            <span class="text-xs font-bold text-zinc-200">Plyer Screen</span>
+          </div>
+        </div>
+        
+        <!-- Screenshot Item 5 -->
+       <div class="flex-none w-40 sm:w-48 md:w-56 aspect-[9/16] bg-zinc-900 border-2 border-zinc-800 rounded-2xl overflow-hidden snap-start relative group shadow-lg hover:border-red-600 transition-all duration-300">
+          <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg7y9-A26eJOFhtW9wWrpiVk0J2ilgB4E5GYThOZ-pgsvauwUjdmGNhBTGoYUceRMlBT3Gwp8dauRsyVHY8OI4w7S8AOPKRPBShmR2SI_R8OK950-LuoA68XQYbICQpBQIm_xh4fKogs8Lrx7Khqz4DmC6O7jhYTT6eNNLUrYvGeKwD4EIf5zOLay8Qzbo/s1600/Screenshot6.jpg" alt="Screenshot 1" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-transparent to-transparent flex items-end p-3">
+            <span class="text-xs font-bold text-zinc-200">Game Screen</span>
+          </div>
+        </div>
+        
+        <!-- Screenshot Item 5 -->
+        <div class="flex-none w-40 sm:w-48 md:w-56 aspect-[9/16] bg-zinc-900 border-2 border-zinc-800 rounded-2xl overflow-hidden snap-start relative group shadow-lg hover:border-red-600 transition-all duration-300">
+          <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhCms7jLmPA27oqKz-LdpKU5IK3grN1lvDTmxQoPi1B7kSz3dhD1O-GZRit-Y3tWC2_UrL-7yiNM6l8hQo_eHS4-seEJnmzB2KUQ4lrTuAddmURogAkFjXgUympJLRm5rDQiqALJhoD8ACi6LgfOh2ZAGkjXZpXCv0w9TmOKuzKXgJqDKcgqD-H7M5y_Ak/s1600/Screenshot7.jpg" alt="Screenshot 1" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-transparent to-transparent flex items-end p-3">
+            <span class="text-xs font-bold text-zinc-200">Music Screen</span>
+          </div>
+        </div>
+
+        <!-- Screenshot Item 6 -->
+       <div class="flex-none w-40 sm:w-48 md:w-56 aspect-[9/16] bg-zinc-900 border-2 border-zinc-800 rounded-2xl overflow-hidden snap-start relative group shadow-lg hover:border-red-600 transition-all duration-300">
+          <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEguqbJUi7gv6QzNjZ8kgjndT6D_6qm1C51InEcZsEXIJOGXDOn1dJHwpOydzVQAwKhv7X24QsbnsBzkeAAwEQiwNYaO5Mou6NZ59b1XJTZ1snh24_7_mYbLwqfbZEYvt7nZgv4O3sO3OLf9FaS8sb3VqDfYC3VtrLaSxU4cKXrPd91LCtM5f1wIHObenwQ/s1600/Screenshot8.jpg" alt="Screenshot 1" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-transparent to-transparent flex items-end p-3">
+            <span class="text-xs font-bold text-zinc-200">Category Screen</span>
+          </div>
+        </div>
+        
+        <!-- Screenshot Item 6 -->
+       <div class="flex-none w-40 sm:w-48 md:w-56 aspect-[9/16] bg-zinc-900 border-2 border-zinc-800 rounded-2xl overflow-hidden snap-start relative group shadow-lg hover:border-red-600 transition-all duration-300">
+          <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRCfCkqjh87-q7_X1q8rMvcI_lI0hA-B6eBJXvenzSKf1Q7BbFnkXpnthVcRyAyEy7QqpQEf7Sh0x4Z3OMDlQvFhMkj8hpOg1QAlZxZBx0GO9cOkXidqT1JxE2-Gk9L7pYZOLlblIxWpCRSI5S92lWzDoHfDR0ikRenJcdk-Au1U2Z_bXqkbc8M_wv_g8/s1600/gps.jpg" alt="Screenshot 1" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-transparent to-transparent flex items-end p-3">
+            <span class="text-xs font-bold text-zinc-200">GPS Map Camera</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Toast Notification Box (Modal replacement) -->
+  <div id="toast" class="fixed bottom-6 right-6 bg-zinc-900 border border-zinc-700 text-white px-5 py-4 rounded-xl shadow-2xl hidden flex-items-center gap-3 z-50 transition-all">
+    <div class="w-8 h-8 rounded-full bg-green-500/20 text-green-500 flex items-center justify-center font-bold">
+      <i class="fa-solid fa-check"></i>
+    </div>
+    <div>
+      <h4 class="text-sm font-bold">Downloading Started</h4>
+      <p class="text-xs text-zinc-400">Movie App APK file downloading...</p>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="w-full py-6 border-t border-zinc-900 text-center text-zinc-600 text-xs px-4">
+    <p>© 2026 Movie APP. All rights reserved.</p>
+  </footer>
+
+  <script>
+   function triggerDownload(event) {
+  // event.preventDefault(); <-- Ei line-ti soriyen nin ba comment korun
+
+  const toast = document.getElementById('toast');
+  if (toast) {
+    toast.classList.remove('hidden');
+    toast.classList.add('flex');
+
+    setTimeout(() => {
+      toast.classList.add('hidden');
+      toast.classList.remove('flex');
+    }, 4000);
+  }
+}
+  </script>
+  
+<script>
+// 1. Right Click bondho
+document.addEventListener('contextmenu', event => event.preventDefault());
+
+// 2. Advanced Security & Alt-Menu Block
+function blockSecurity(e) {
+    // Alt key block (System Menu block korar chesta)
+    if (e.altKey || e.keyCode == 18) {
+        e.preventDefault();
+        return false;
+    }
+
+    // F12, Ctrl+U, Ctrl+Shift+I, Ctrl+S, Ctrl+C block
+    if (e.keyCode == 123 || 
+        (e.ctrlKey && e.keyCode == 85) || 
+        (e.ctrlKey && e.shiftKey && (e.keyCode == 73 || e.keyCode == 74 || e.keyCode == 67)) || 
+        (e.ctrlKey && e.keyCode == 83) || 
+        (e.ctrlKey && e.keyCode == 67)) {
+        e.preventDefault();
+        return false;
+    }
+}
+
+// Keydown ebong Keyup — duto event-ei block kora hochhe jate menu na ashe
+document.addEventListener('keydown', blockSecurity);
+document.addEventListener('keyup', blockSecurity);
+
+// 3. Text Selection block
+document.onselectstart = function() { return false; };
+</script>
+</body>
+</html>
